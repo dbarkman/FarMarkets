@@ -61,3 +61,7 @@ tools/run.sh tools/balance.js
 
 `tools/run.sh` uses node when it is installed, and the JavaScript shell that ships with
 macOS when it is not.
+
+## License
+
+[MIT](LICENSE).
